@@ -1,7 +1,7 @@
 server:
   port: 8081
 welcome:
-  message: hello-department1
+  message: hello-department12
 
 spring:
   datasource:
